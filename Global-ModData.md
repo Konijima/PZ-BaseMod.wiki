@@ -7,6 +7,8 @@
 
 ## Define your mod GlobalModData
 
+In your config file
+
 ```lua
 ClientModData = {
     PriceList = true,    -- true mean we request to the server when the client has connect
