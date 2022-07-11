@@ -1,19 +1,23 @@
 # BaseMod Concept
 
-BaseMod Concept can be used as an example or template to structure a Project Zomboid LUA mod. It show how to use the famous `require` function to define load order of your scripts.
+BaseMod Concept can be used as an example or template to structure a Project Zomboid LUA mod.  
+Proper usage of the `require` function to manage file load order and prevent usage of globals.
 
-## What does it do?
-- Offer a base to quick start a new project.
-- Quickly define Custom Events from your config file.
-- Quickly define global ModData and easily access it anywhere.
-- Handling of receiving Global ModData is already done for you.
-- Offer a clean & easy way to structure your project as it grow bigger.
+## Some selling points
+- Quick-start a new PZ mod.
+- Easily use **Custom Events** and **GlobalModData** in your mod.
+- Neat base structure to start and grow your project into.
+- Modularize and reload scripts efficiently during development.
 
-## Getting Started
+## Let's getting started
 
-Edit the mod config file at `lua/shared/MyModName/Config.lua`
-1) Change the `ModName`.
-2) Change the `ModInfo` with your own.
-3) Define the Global ModData needed for your mod.
-4) Add custom events into the `ClientEvents` and `ServerEvents` tables.
+First of all, clone or download this project and copy the `lua/` directory into your mod `media/` directory.
+
+Go to `lua/shared/MyModName/Config.lua` and edit the configuration of the mod.
+
+1) Change the `ModName` for the name of your mod.
+2) Change the `ModInfo` with your own and add anything you want to it.
+3) Define the GlobalModData table names your mod will use.
+4) Define the Custom Events your mod will use.
+
 >*If you need to, add new fields to the config object and access it using `Client.Config.MyField` and `Server.Config.MyField`.*
