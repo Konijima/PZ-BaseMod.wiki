@@ -29,9 +29,9 @@ It is triggered after the GlobalModData is initialized, so the table are ready t
 **Client**
 ```lua
 local function onModDataInitialized()
-    Client.Log( Client.Data.LocalPlayer ) --- Table is ready
+    Client.Log( Client.Data.LocalPlayer ) --- Table is ready with it's data
 
-    Client.Log( Client.Data.PriceList )   --- Is ready but not received yet
+    Client.Log( Client.Data.PriceList )   --- Is ready but data is not received yet
 end
 Client.AddEvent("OnModDataInitialized", onModDataInitialized);
 ```
@@ -40,7 +40,7 @@ Client.AddEvent("OnModDataInitialized", onModDataInitialized);
 **Server**
 ```lua
 local function onModDataInitialized()
-    Server.Log( Server.Data.PriceList ) --- Table is ready
+    Server.Log( Server.Data.PriceList ) --- Table is ready with it's data
 end
 Server.AddEvent("OnModDataInitialized", onModDataInitialized);
 ```
