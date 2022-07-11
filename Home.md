@@ -3,13 +3,13 @@
 BaseMod Concept can be used as an example or template to structure a Project Zomboid LUA mod.  
 Proper usage of the `require` function to manage file load order and prevent usage of globals.
 
-## Some selling points
+## Selling Points
 - Quick-start a new PZ mod.
 - Easily use **Custom Events** and **GlobalModData** in your mod.
 - Neat base structure to start and grow your project into.
 - Modularize and reload scripts efficiently during development.
 
-## Let's getting started
+## Let's Get Started
 
 First of all, clone or download this project and copy the `lua/` directory into your mod `media/` directory.
 
