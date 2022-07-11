@@ -17,7 +17,7 @@ ServerEvents = {
 
 ## AddEvent
 
-Add a callback to a custom event so that it is executed when triggered.
+Add a callback to a **Custom Event** to be executed when the event is triggered.
 
 ```lua
 local function myCustomEventCallback(arg1, ...)
@@ -36,7 +36,7 @@ Server.AddEvent("OnMyCustomServerEvent", myCustomEventCallback);
 
 ## RemoveEvent
 
-Remove a callback from a custom event so that it is no longer executed.
+Remove a callback from a **Custom Event** to stop it from being executed when the event is triggered.
 
 ```lua
 Client.RemoveEvent("OnMyCustomClientEvent", myCustomEventCallback);
@@ -49,7 +49,7 @@ Server.RemoveEvent("OnMyCustomServerEvent", myCustomEventCallback);
 
 ## TriggerEvent
 
-Trigger a custom event and pass any parameters that you need.
+Trigger a **Custom Event** and pass any parameters that you need.
 
 ```lua
 Client.TriggerEvent("OnMyCustomClientEvent", "param1", "param2", "param3");
