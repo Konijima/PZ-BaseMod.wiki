@@ -1,8 +1,10 @@
-## GlobalModData store information into the World
+## GlobalModData store data into the World
 
-Both client and server can have their own **GlobalModData** but the clients can request the server's GlobalModData receive the latest data.
+- **GlobalModData** will be lost if the world is reset.  
+- Both client and server can have their own **GlobalModData**.  
+- Clients can request the server's GlobalModData latest data.  
 
-## Define your mod GlobalModData config
+## Define your mod GlobalModData
 
 ```lua
 ClientModData = {
