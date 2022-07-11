@@ -1,4 +1,4 @@
-Add the **Custom Events** you want to create into your config file.
+Add the **Custom Events** to create into your config file.
 ```lua
 ClientEvents = {
     "MyCustomClientEvent",
