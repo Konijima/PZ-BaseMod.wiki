@@ -3,6 +3,7 @@
 - **GlobalModData** will be lost if the world is reset.  
 - Both client and server can have their own **GlobalModData**.  
 - Clients can request the server's GlobalModData latest data.  
+- Server can send the latest data to all clients.
 
 ## Define your mod GlobalModData
 
