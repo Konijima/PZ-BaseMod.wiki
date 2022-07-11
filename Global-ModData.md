@@ -1,33 +1,29 @@
-**Global ModData can be useful to store information into the World.**  
-Both client and server can have their own Global ModData but clients can request that ModData to the server to get the latest version of it.
+## GlobalModData store information into the World
 
-For example if you wanted to have a **Price List** synchronized between everybody you would create the same table on both client and server.
-When the player connect it would request the latest snapshot of that table and using commands you would keep it up-to-date.
+Both client and server can have their own **GlobalModData** but the clients can request the server's GlobalModData receive the latest data.
+
+## Define your mod GlobalModData config
+
 ```lua
 ClientModData = {
-    PriceList = true, -- true mean we request to the server on connect
+    PriceList = true,    -- true mean we request to the server when the client has connect
+    localPlayer = false  -- false mean we will only store this mod data locally on the client
 },
 
 ServerModData = {
-    "PriceList", -- server table names are just a string
+    "PriceList",         -- ServerModData are only local to the server
 },
 ```
->*To have a client and server GlobalModData table synchronized it must have the same name.*
-
-Some Global ModData table don't need to be networked, they are only relevant to the server or to the client itself.
-```lua
-        ClientModData = {
-LocalPlayer = false, -- false mean we do not request the server ever and is only available to this client
-},
-```
+>*To have a client and server GlobalModData table synchronized both must have the same name.*
 
 <br>
 
-## Access Global ModData after it's initialized
+## OnModDataInitialized
 
-The custom event `OnModDataInitialized` is an internal event you do not need to add it to your config. It is triggered after the GlobalModData is initialized.
+The **Custom Event** `OnModDataInitialized` is an internal event and do not need to add it to your config.  
+It is triggered after the GlobalModData is initialized, so the table are ready to be read and written to.
 
-**OnModDataInitialized on the client:**
+**Client**
 ```lua
 local function onModDataInitialized()
     Client.Log( Client.Data.LocalPlayer ) --- Table is ready
@@ -38,7 +34,7 @@ Client.AddEvent("OnModDataInitialized", onModDataInitialized);
 ```
 >*Global ModData that request data to the server will not have received the data in `OnModDataInitialized` yet.*
 
-**OnModDataInitialized on the server:**
+**Server**
 ```lua
 local function onModDataInitialized()
     Server.Log( Server.Data.PriceList ) --- Table is ready
