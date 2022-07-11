@@ -1,5 +1,3 @@
-# Commands
-
 Communication between the client & server is done using commands.
 
 ## Sending Commands
