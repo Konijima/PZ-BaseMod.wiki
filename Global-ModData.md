@@ -23,7 +23,7 @@ ServerModData = {
 
 ## OnModDataInitialized
 
-The **Custom Event** `OnModDataInitialized` is an internal event and do not need to add it to your config.  
+The **Custom Event** `OnModDataInitialized` is an internal event and do not need to be added to your config.  
 It is triggered after the GlobalModData is initialized, so the table are ready to be read and written to.
 
 **Client**
