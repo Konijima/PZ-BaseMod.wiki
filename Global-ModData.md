@@ -32,7 +32,7 @@ local function onModDataInitialized()
 end
 Client.AddEvent("OnModDataInitialized", onModDataInitialized);
 ```
->*Global ModData that request data to the server will not have received the data in `OnModDataInitialized` yet.*
+>*Client GlobalModData request data to the server during the initialization, so it will not have the data just yet.*
 
 **Server**
 ```lua
@@ -42,8 +42,8 @@ end
 Server.AddEvent("OnModDataInitialized", onModDataInitialized);
 ```
 
->*Never set the GlobalModData table directly, eg: `Client.Data.LocalPlayer = {}` or it will not point to the ModData reference anymore.*
+>*Never set the GlobalModData table directly, eg: `Client.Data.LocalPlayer = {}` or it will not point not save it into GlobalModData anymore.*
 
->*GlobalModData tables can be `array table` and or `key:value table` only.*
+>*GlobalModData tables can be `array table` and/or `key pairs table` only.*
 
->*It is not recommended to save instance object into ModData, it cannot load it back properly.* 
+>*It is not recommended to save instance object into ModData, those object cannot load back into an instance.* 
