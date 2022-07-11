@@ -1,14 +1,17 @@
-Add any custom event name you need into your config file.
+Add the **Custom Events** you want to create into your config file.
 ```lua
 ClientEvents = {
     "MyCustomClientEvent",
+    "OnPlayerJumpCompleted",
+    "OnPlayerPunchGround",
 },
 
 ServerEvents = {
     "MyCustomServerEvent",
+    "OnPlayerDied",
 },
 ```
->*All custom events are internally prefixed with your ModName so there is no conflict between mods.*
+>*All custom events are internally prefixed with your **ModName** to prevent conflict between mods.*
 
 <br>
 
