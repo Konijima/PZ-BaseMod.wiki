@@ -1,4 +1,15 @@
-# Getting Started
+# BaseMod Concept
+
+BaseMod Concept can be used as an example or template to structure a Project Zomboid LUA mod. It show how to use the famous `require` function to define load order of your scripts.
+
+## What does it do?
+- Offer a base to quick start a new project.
+- Quickly define Custom Events from your config file.
+- Quickly define global ModData and easily access it anywhere.
+- Handling of receiving Global ModData is already done for you.
+- Offer a clean & easy way to structure your project as it grow bigger.
+
+## Getting Started
 
 Edit the mod config file at `lua/shared/MyModName/Config.lua`
 1) Change the `ModName`.
