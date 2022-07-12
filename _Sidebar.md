@@ -4,6 +4,9 @@
 |[Directory Structure](https://github.com/Konijima/Project-Zomboid-BaseMod-Concept/wiki/Directory-Structure)|
 |---|
 
+|[Mod Config](https://github.com/Konijima/Project-Zomboid-BaseMod-Concept/wiki/Mod-Config)|
+|---|
+
 |[Client Object](https://github.com/Konijima/Project-Zomboid-BaseMod-Concept/wiki/Client-Object)|
 |---|
 
