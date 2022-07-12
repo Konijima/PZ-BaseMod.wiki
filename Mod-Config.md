@@ -12,7 +12,7 @@ ModName         --- String, your mod ID, preferably don't use spaces into a mod 
 
 ModVersion      --- String, your mod version.
 
-ModInfo         --- KeyPair Table, your mod Meta data to be printed when the mod is loaded.
+ModInfo         --- KeyPair table, your mod Meta data to be printed when the mod is loaded.
 
 ClientModData   --- KeyPair table, GlobalModData names to create on the client.
 
