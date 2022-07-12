@@ -1,5 +1,4 @@
-# Mod Config
-
+Find the config file at:
 ```
 shared/MyModName/Config.lua
 ```
