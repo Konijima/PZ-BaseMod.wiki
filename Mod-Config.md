@@ -1,3 +1,11 @@
+# Mod Config
+
+```
+shared/MyModName/Config.lua
+```
+
+# Required Fields
+
 Your mod config must contains these fields:
 
 ```lua
@@ -15,3 +23,7 @@ ClientEvents    --- Array table, Custom Event names to create on the client.
 
 ServerEvents    --- Array table, Custom Event names to create on the server.
 ```
+
+# Optional Fields
+
+You can add any custom fields to the config object that your mod will need.
