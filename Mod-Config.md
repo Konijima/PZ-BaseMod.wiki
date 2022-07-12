@@ -3,7 +3,7 @@ Your mod config must contains these fields:
 ```lua
 ModName         --- String, your mod ID, preferably don't use spaces into a mod ID.
 
-ModVersion      --- String, yThe version of your mod for logging purpose.
+ModVersion      --- String, your mod version.
 
 ModInfo         --- KeyPair Table, your mod Meta data to be printed when the mod is loaded.
 
