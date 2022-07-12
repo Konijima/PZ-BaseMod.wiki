@@ -18,8 +18,8 @@ Go to `lua/shared/MyModName/Config.lua` and edit the configuration of the mod.
 
 1) Change the `ModName` for the name of your mod.
 2) Change the `ModInfo` with your own and add anything you want to it.
-3) Define the GlobalModData table names your mod will use.
-4) Define the Custom Events your mod will use.
+3) Define the [GlobalModData](https://github.com/Konijima/Project-Zomboid-BaseMod-Concept/wiki/Global-ModData) table names your mod will use.
+4) Define the [Custom Events](https://github.com/Konijima/Project-Zomboid-BaseMod-Concept/wiki/Custom-Events) your mod will use.
 5) Use a text-editor to rename all instance of `MyModName` by your own mod name.
 6) Rename the 3 directories `MyModName` by your own mod name.
 
