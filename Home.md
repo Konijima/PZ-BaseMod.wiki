@@ -4,6 +4,7 @@ BaseMod Concept can be used as an example or template to structure a Project Zom
 Proper usage of the `require` function to manage file load order and prevent usage of globals.
 
 ## Selling Points
+
 - Quick-start a new PZ mod.
 - Easily use **Custom Events** and **GlobalModData** in your mod.
 - Neat base structure to start and grow your project into.
