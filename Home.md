@@ -11,7 +11,7 @@ Proper usage of the `require` function to manage file load order and prevent usa
 
 ## Let's Get Started
 
-First of all, clone or download this project and copy the `lua/` directory into your mod `media/` directory.
+First of all, clone or [download](https://github.com/Konijima/Project-Zomboid-BaseMod-Concept/archive/refs/heads/master.zip) this project and copy the `lua/` directory into your mod `media/` directory.
 
 Go to `lua/shared/MyModName/Config.lua` and edit the configuration of the mod.
 
