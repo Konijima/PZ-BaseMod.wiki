@@ -1,6 +1,6 @@
-# BaseMod Concept
+# BaseMod
 
-BaseMod Concept can be used as an example or template to structure a Project Zomboid LUA mod.  
+BaseMod can be used as an example or template to structure a Project Zomboid LUA mod.  
 Proper usage of the `require` function to manage file load order and prevent usage of globals.
 
 <br>
